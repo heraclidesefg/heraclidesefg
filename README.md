@@ -27,6 +27,16 @@ Atuo também na formação de novos profissionais de TI, ensinando programação
 
 ---
 
+## 🔥 Streak (sequência de contribuições)
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=heraclidesefg&theme=radical" />
+
+</div>
+
+---
+
 ## 🛠️ Tecnologias que domino
 
 <div style="display: inline_block"><br>
